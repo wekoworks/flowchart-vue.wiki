@@ -8,7 +8,8 @@ nodes|Collection of nodes|`Array`|`[{id: 1, x: 140, y: 270, name: 'Start', type:
 connections|Collection of connections|`Array`|`[{source: {id: 1, position: 'right'}, destination: {id: 2, position: 'left'}, id: 1, type: 'pass',          }]`
 width|Width of canvas|`String` \| `Number`|`800`
 height|Height of canvas|`String` \| `Number`|`600`
-locale|Display language|`String`|`'en'`
+locale|Display language, available values: `'en'`, `'zh'`|`String`|`'en'`
+readonly|Read-only|`Boolean`|false
 editnode|Display language|`(node) => void`|-
 editconnection|Display language|`(connection) => void`|-
 save|Display language|`(nodes, connections) => void`|-
