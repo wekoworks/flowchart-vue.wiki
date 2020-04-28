@@ -22,6 +22,8 @@ id|ID|`Number`|`+new Date()`
 x|Horizontal position of node|`Number`|-
 y|Vertical position of node|`Number`|-
 type|Type of node|`String`|`'operation'`
+width|Width of node|`Number`|`120`
+height|Height of node|`Number`|`60`
 
 ### Properties.Connection
 
