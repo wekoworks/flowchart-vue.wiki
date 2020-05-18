@@ -24,7 +24,6 @@ y|Vertical position of node|`Number`|-
 type|Type of node|`String`|`'operation'`
 width|Width of node|`Number`|`120`
 height|Height of node|`Number`|`60`
-render|Custom render function|`Function`|Function of create standard shapes(ellipsis, rectangle)
 
 ### Properties.Connection
 
