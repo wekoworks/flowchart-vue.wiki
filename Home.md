@@ -10,10 +10,11 @@ width|Width of canvas|`String` \| `Number`|`800`
 height|Height of canvas|`String` \| `Number`|`600`
 locale|Display language, available values: `'en'`, `'zh'`|`String`|`'en'`
 readonly|Read-only|`Boolean`|false
+render|Custom render function|`null`
 editnode|Node double-click event|`(node) => void`|-
 editconnection|Connection double-click event|`(connection) => void`|-
 save|Save event|`(nodes, connections) => void`|-
-render|Custom render function|`null`
+dblclick|Background double-click event|`(position: {x: number, y: number}) => void`|-
 
 ### Properties.Node
 
