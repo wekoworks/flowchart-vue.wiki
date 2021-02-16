@@ -16,6 +16,9 @@ editconnection|Connection double-click event|`(connection) => void`|-
 save|Save event|`(nodes, connections) => void`|-
 dblclick|Background double-click event|`(position: {x: number, y: number}) => void`|-
 connect|Connect event|`(node, nodes, connections) => void`|-
+disconnect|Disconnect event|`(node, nodes, connections) => void`|-
+add|Add node event|`(node, nodes, connections) => void`|-
+delete|Delete node event|`(node, nodes, connections) => void`|-
 
 ### Properties.Node
 
