@@ -20,6 +20,7 @@ disconnect|Disconnect event|`(node, nodes, connections) => void`|-
 add|Add node event|`(node, nodes, connections) => void`|-
 delete|Delete node event|`(node, nodes, connections) => void`|-
 select|Select node event|`nodes => void`|-
+selectconnection|Select connection event|`connections => void`|-
 
 ### Properties.Node
 
